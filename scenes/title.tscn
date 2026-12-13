@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://dmwkqgruqc5sx"]
+
+[node name="Title" type="CanvasLayer" unique_id=53930473]
+
+[node name="Root" type="Control" parent="." unique_id=1731534665]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Title" type="Label" parent="Root" unique_id=1294899864]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 23.0
+
+[node name="Start" type="Button" parent="Root" unique_id=1944878746]
+layout_mode = 0
+offset_right = 8.0
+offset_bottom = 8.0
+
+[node name="Quit" type="Button" parent="Root" unique_id=1708387529]
+layout_mode = 0
+offset_right = 8.0
+offset_bottom = 8.0

@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://db8vrobl2yfaw"]
+
+[ext_resource type="Script" uid="uid://hew0cpsm6vf0" path="res://scripts/boulder.gd" id="1_7lox5"]
+[ext_resource type="Texture2D" uid="uid://dwe5bj33nvj5k" path="res://assets/art/boulder.png" id="2_wye2t"]
+
+[node name="Boulder" type="Node2D" unique_id=681103836]
+script = ExtResource("1_7lox5")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1885187625]
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("2_wye2t")
